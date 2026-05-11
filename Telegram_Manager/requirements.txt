@@ -1,0 +1,7 @@
+aiogram
+telethon
+python-dotenv
+pyrogram
+tgcrypto
+qrcode[pil]
+Pillow
